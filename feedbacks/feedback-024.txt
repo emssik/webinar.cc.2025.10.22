@@ -1,0 +1,6 @@
+Subject: Why no bulk actions?
+
+I need to delete/move/tag 50 items at once but I have to do them one by one. This is incredibly time-consuming. Please add bulk actions with checkboxes. This is basic functionality that should have been there from day one.
+
+User: andrew.wright@efficiency.io
+Date: 2025-01-26

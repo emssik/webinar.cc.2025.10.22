@@ -1,0 +1,6 @@
+Subject: Calendar view needed
+
+Please add a calendar view for tasks with due dates. Right now everything is just a list and I can't see what's coming up this week/month at a glance. Calendar view would make planning so much easier.
+
+User: kevin.lewis@planning.team
+Date: 2025-01-23

@@ -1,0 +1,6 @@
+Subject: Search function is broken
+
+The search feature hasn't worked properly for 2 weeks. It only finds about 30% of my documents even when I search for exact titles. This makes the product almost unusable when you have hundreds of files. Really disappointed.
+
+User: emily.davis@marketing.pro
+Date: 2025-01-17

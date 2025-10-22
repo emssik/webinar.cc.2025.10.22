@@ -1,0 +1,6 @@
+Subject: App crashes when uploading large files
+
+The app completely crashes every time I try to upload a file larger than 50MB. I'm on Windows 11, Chrome browser. This is really frustrating because I need to upload project files that are usually 100-200MB. Please fix this ASAP!
+
+User: sarah.johnson@techcorp.com
+Date: 2025-01-14

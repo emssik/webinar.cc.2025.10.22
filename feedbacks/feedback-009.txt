@@ -1,0 +1,6 @@
+Subject: Export to PDF feature needed
+
+I need to export my reports to PDF to send to clients, but there's no export option. I have to copy-paste into Word then convert to PDF which is super tedious and the formatting gets messed up. Please add PDF export!
+
+User: chris.martinez@consulting.biz
+Date: 2025-01-18

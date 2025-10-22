@@ -1,0 +1,6 @@
+Subject: Import from Notion not working
+
+I tried to import my data from Notion using your import tool and it failed 3 times. No error message, just "import failed." I have 2 years of data I need to migrate. Please fix the import feature or provide better documentation on how to use it.
+
+User: joseph.adams@migrating.user
+Date: 2025-01-28

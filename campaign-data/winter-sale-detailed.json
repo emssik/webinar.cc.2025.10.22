@@ -1,0 +1,33 @@
+{
+  "campaign_name": "Winter Sale 2025",
+  "campaign_id": "WS-2025-001",
+  "channel": "Google Ads + Facebook Ads",
+  "objective": "Conversions",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-01-31"
+  },
+  "metrics": {
+    "impressions": 125000,
+    "clicks": 2625,
+    "conversions": 171,
+    "spend": 2520,
+    "revenue": 15500,
+    "cost_per_click": 0.96,
+    "cost_per_acquisition": 14.74,
+    "click_through_rate": 2.1,
+    "conversion_rate": 6.51,
+    "return_on_ad_spend": 6.15
+  },
+  "demographics": {
+    "top_age_group": "25-34",
+    "top_gender": "Mixed (52% F, 48% M)",
+    "top_location": "US, UK, Canada"
+  },
+  "devices": {
+    "mobile": "58%",
+    "desktop": "35%",
+    "tablet": "7%"
+  },
+  "notes": "Exceptional performance. 30% off offer resonated well with past purchasers. Strong creative with product imagery. Recommend scaling budget."
+}

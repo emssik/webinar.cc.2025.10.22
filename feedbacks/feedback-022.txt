@@ -1,0 +1,6 @@
+Subject: Duplicate detection would help
+
+I keep accidentally creating duplicate projects/documents because there's no warning. A simple "similar name already exists" alert would prevent this. Small feature but would save a lot of cleanup work.
+
+User: matthew.young@organizer.net
+Date: 2025-01-25

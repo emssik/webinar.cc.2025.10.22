@@ -1,0 +1,6 @@
+Subject: Can't collaborate with team members
+
+I invited 3 team members but they can't edit the same document at the same time. When one person is editing, others get "read-only" mode. This defeats the whole purpose of a collaboration tool! Please add real-time collaboration.
+
+User: lisa.anderson@agency.co
+Date: 2025-01-18

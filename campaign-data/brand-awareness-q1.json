@@ -1,0 +1,33 @@
+{
+  "campaign_name": "Brand Awareness Q1",
+  "campaign_id": "BA-2025-Q1",
+  "channel": "LinkedIn Ads + Display Network",
+  "objective": "Brand Awareness",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-01-31"
+  },
+  "metrics": {
+    "impressions": 450000,
+    "clicks": 1350,
+    "conversions": 18,
+    "spend": 3800,
+    "revenue": 1200,
+    "cost_per_click": 2.81,
+    "cost_per_acquisition": 211.11,
+    "click_through_rate": 0.3,
+    "conversion_rate": 1.33,
+    "return_on_ad_spend": 0.32
+  },
+  "demographics": {
+    "top_age_group": "35-54",
+    "top_gender": "Male (67%)",
+    "top_location": "US Enterprise hubs (SF, NYC, Austin)"
+  },
+  "devices": {
+    "mobile": "42%",
+    "desktop": "55%",
+    "tablet": "3%"
+  },
+  "notes": "CRITICAL ISSUES: CTR far below benchmark (0.3% vs 1.0% target). Very poor ROAS (0.32 - losing money). Creative needs complete overhaul. Recommend PAUSE and redesign before continuing."
+}

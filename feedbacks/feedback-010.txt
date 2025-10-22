@@ -1,0 +1,6 @@
+Subject: Slow performance on large projects
+
+The app becomes unbearably slow when I have a project with 100+ items. Takes 5-10 seconds just to load a page. Scrolling is laggy. I'm on a high-end MacBook Pro so it's definitely not my hardware. Performance optimization needed badly.
+
+User: amanda.white@productteam.io
+Date: 2025-01-19

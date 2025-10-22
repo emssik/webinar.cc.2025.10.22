@@ -1,0 +1,6 @@
+Subject: Need API access
+
+We want to integrate your product with our internal systems but there's no API. This is a dealbreaker for enterprise customers. We need to automate data sync, pull reports, and trigger actions programmatically. When will you release an API?
+
+User: paul.jackson@enterprise.tech
+Date: 2025-01-21

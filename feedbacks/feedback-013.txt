@@ -1,0 +1,6 @@
+Subject: Confusing user interface
+
+I've been trying to figure out how to create templates for 30 minutes and still can't find it. The UI is not intuitive at all. Too many buttons, unclear labels, no onboarding tutorial. I'm a tech-savvy person and I'm struggling - imagine regular users!
+
+User: steven.garcia@designstudio.net
+Date: 2025-01-20

@@ -1,0 +1,6 @@
+Subject: Security concerns
+
+How is my data encrypted? Where are your servers located? I can't find any security documentation. As a healthcare company, we need SOC 2 compliance and clear security practices. Please provide detailed security documentation.
+
+User: elizabeth.lopez@healthcare.secure
+Date: 2025-01-26

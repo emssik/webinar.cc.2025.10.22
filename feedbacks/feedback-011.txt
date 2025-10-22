@@ -1,0 +1,6 @@
+Subject: Integration with Slack would be game-changer
+
+Please add Slack integration! I want notifications in Slack when someone comments or updates a document. Right now I have to constantly check the app or email which is inefficient. Slack integration is a must-have for teams.
+
+User: brian.thompson@techstartup.com
+Date: 2025-01-19

@@ -1,0 +1,6 @@
+Subject: Customizable templates needed
+
+The built-in templates are okay but I need to create my own custom templates for our specific workflows. This would save hours every week. Please add the ability to save any document as a template that can be reused.
+
+User: christopher.green@workflow.co
+Date: 2025-01-28
